@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+__MACOSX/
+
+# Development
+docker-compose.yml
+
+# WordPress.org directory assets (uploaded via SVN separately)
+assets/screenshot-*.png
+assets/banner-*.png
+assets/icon-*.png

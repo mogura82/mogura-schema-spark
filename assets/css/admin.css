@@ -1,0 +1,298 @@
+/* ===== 設定ページ ===== */
+.ss-settings-wrap h1 {
+  margin-bottom: 0;
+}
+
+.ss-tab-nav {
+  margin-bottom: 0 !important;
+}
+
+.ss-tab-content {
+  background: #fff;
+  border: 1px solid #c3c4e7;
+  border-top: none;
+  padding: 24px;
+}
+
+.ss-tab-desc {
+  color: #666;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+/* デフォルト設定テーブル */
+.ss-defaults-table th,
+.ss-defaults-table td {
+  padding: 10px 14px;
+  vertical-align: middle;
+}
+
+.ss-pt-code {
+  margin-left: 8px;
+  font-size: 11px;
+  color: #999;
+  font-weight: normal;
+}
+
+/* ページ個別設定テーブル */
+.ss-pages-table th,
+.ss-pages-table td {
+  padding: 10px 12px;
+  vertical-align: middle;
+}
+
+.ss-col-title strong {
+  display: block;
+  margin-bottom: 2px;
+}
+
+.ss-ext-link {
+  color: #999;
+  font-size: 11px;
+  text-decoration: none;
+  margin-left: 4px;
+}
+
+.ss-ext-link:hover {
+  color: #6a6bd8;
+}
+
+.ss-select {
+  min-width: 200px;
+}
+
+.ss-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.ss-badge-pub {
+  background: #e6f4ea;
+  color: #1e7e34;
+}
+
+.ss-badge-draft {
+  background: #f0f0f0;
+  color: #888;
+}
+
+/* クイック保存メッセージ */
+.ss-save-msg {
+  padding: 8px 14px;
+  margin-bottom: 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.ss-save-msg.ss-success {
+  background: #e6f4ea;
+  color: #1e7e34;
+  border-left: 4px solid #1e7e34;
+}
+
+.ss-save-msg.ss-error {
+  background: #fdecea;
+  color: #c62828;
+  border-left: 4px solid #c62828;
+}
+
+/* ページネーション */
+.ss-pagination {
+  margin-top: 12px;
+  text-align: right;
+}
+
+.ss-pagination a,
+.ss-pagination .current {
+  display: inline-block;
+  padding: 4px 10px;
+  margin: 0 2px;
+  border: 1px solid #ddd;
+  border-radius: 3px;
+  font-size: 13px;
+}
+
+.ss-pagination a {
+  color: #6a6bd8;
+  text-decoration: none;
+}
+
+.ss-pagination .current {
+  background: #6a6bd8;
+  color: #fff;
+  border-color: #6a6bd8;
+}
+
+/* ===== メタボックス ===== */
+.ss-wrap {
+  padding: 8px 4px;
+  font-size: 13px;
+}
+
+/* タイプセレクター */
+.ss-type-selector {
+  background: #f8f9ff;
+  border: 1px solid #c3c4e0;
+  border-radius: 6px;
+  padding: 12px 16px;
+  margin-bottom: 20px;
+}
+
+.ss-type-selector select {
+  font-size: 14px;
+  font-weight: 600;
+  padding: 6px 10px;
+  min-width: 240px;
+}
+
+/* パネル（タイプ別） */
+.ss-panel {
+  display: none;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.ss-panel.ss-active {
+  display: block;
+}
+
+.ss-panel-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1d2327;
+  margin: 0 0 12px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #6a6bd8;
+}
+
+.ss-panel-title.ss-mt {
+  margin-top: 20px;
+}
+
+/* 行 */
+.ss-row {
+  margin-bottom: 12px;
+}
+
+.ss-label {
+  display: block;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 4px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.ss-hint {
+  color: #888;
+  font-size: 11px;
+  margin: 4px 0 0;
+}
+
+/* 入力フィールド */
+.ss-input-full {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.ss-input-half {
+  width: 50%;
+  box-sizing: border-box;
+}
+
+/* FAQ */
+.ss-faq-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-bottom: 12px;
+  padding: 12px;
+  background: #fafafa;
+  border: 1px solid #e5e5e5;
+  border-radius: 4px;
+}
+
+.ss-faq-handle {
+  font-weight: 700;
+  color: #6a6bd8;
+  min-width: 24px;
+  padding-top: 6px;
+  font-size: 12px;
+}
+
+.ss-faq-fields {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ss-faq-q,
+.ss-faq-a {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* パンくず */
+.ss-bc-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.ss-bc-pos {
+  font-weight: 700;
+  color: #6a6bd8;
+  min-width: 20px;
+  text-align: center;
+  font-size: 12px;
+}
+
+.ss-input-bc-name {
+  width: 28%;
+}
+
+.ss-input-bc-url {
+  flex: 1;
+}
+
+/* 営業時間 */
+.ss-hours-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.ss-hours-item .ss-input-full {
+  flex: 1;
+}
+
+/* ボタン */
+#ss-add-faq,
+#ss-add-bc,
+#ss-add-hours {
+  margin-top: 8px;
+  color: #6a6bd8;
+  border-color: #6a6bd8;
+}
+
+.ss-remove-faq,
+.ss-remove-bc,
+.ss-remove-hours {
+  white-space: nowrap;
+  color: #cc1818;
+  border-color: #cc1818;
+  font-size: 11px;
+  padding: 2px 8px;
+  height: auto;
+}
